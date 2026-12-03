@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FrameFlow — Управління візуальними проєктами</title>
+  <!-- 1-й спосіб: зовнішня таблиця стилів -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- 2-й спосіб: внутрішня таблиця стилів -->
+  <style>
+    .accent-quote { font-style: italic; }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">Frame<span>Flow</span></a>
+      <nav class="nav" aria-label="Головне меню">
+        <ul class="nav__list">
+          <li><a class="nav__link nav__link--active" href="index.html">Головна</a></li>
+          <li><a class="nav__link" href="pages/projects.html">Проєкти</a></li>
+          <li><a class="nav__link" href="pages/workflow.html">Процеси</a></li>
+          <li><a class="nav__link" href="pages/contact.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="snap-container">
+    <!-- Секція 1: Головний екран -->
+    <section class="snap-section snap-section--hero" id="sec-1">
+      <div class="container">
+        <h1 class="hero__title">Організуйте роботу над кадрами та задачами в єдиному потоці</h1>
+        <p class="hero__text">Платформа FrameFlow для планування етапів продакшну, контролю дедлайнів та командної взаємодії.</p>
+        <a class="btn" href="#sec-3">Переглянути шаблони</a>
+      </div>
+    </section>
+
+    <!-- Секція 2: Переваги та цитата -->
+    <section class="snap-section" id="sec-2">
+      <div class="container">
+        <h2 class="section__title">Ключові можливості платформи</h2>
+        <ul class="features-list">
+          <li>Візуальна розкадровка та трекінг статусів у реальному часі</li>
+          <li>Спільний доступ для дизайнерів, монтажерів і менеджерів</li>
+          <li>Автоматичний контроль версій та історія правок</li>
+        </ul>
+        <blockquote class="quote accent-quote">
+          «Чітка структура етапів скорочує час узгодження проєкту вдвічі».
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Секція 3: Сітка карток без медіазапитів -->
+    <section class="snap-section" id="sec-3">
+      <div class="container">
+        <h2 class="section__title">Популярні шаблони проєктів</h2>
+        <div class="cards">
+          <article class="card">
+            <img class="card__img" src="assets/img/preview.svg" alt="Відеопродакшн" width="320" height="200">
+            <h3 class="card__title">Відеопродакшн</h3>
+            <p class="card__price">12 етапів</p>
+            <a class="btn btn--sm" href="pages/projects.html">Відкрити</a>
+          </article>
+
+          <article class="card">
+            <img class="card__img" src="assets/img/preview.svg" alt="UI/UX Дизайн" width="320" height="200">
+            <h3 class="card__title">UI/UX Дизайн</h3>
+            <p class="card__price">8 етапів</p>
+            <a class="btn btn--sm" href="pages/projects.html">Відкрити</a>
+          </article>
+
+          <article class="card">
+            <img class="card__img" src="assets/img/preview.svg" alt="Motion-дизайн" width="320" height="200">
+            <h3 class="card__title">Motion-дизайн</h3>
+            <p class="card__price">10 етапів</p>
+            <a class="btn btn--sm" href="pages/projects.html">Відкрити</a>
+          </article>
+
+          <article class="card">
+            <img class="card__img" src="assets/img/preview.svg" alt="Контент-план" width="320" height="200">
+            <h3 class="card__title">Контент-план</h3>
+            <p class="card__price">6 етапів</p>
+            <a class="btn btn--sm" href="pages/projects.html">Відкрити</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Секція 4: Таблиця порівняння -->
+    <section class="snap-section" id="sec-4">
+      <div class="container">
+        <h2 class="section__title">Порівняння тарифних планів</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Параметр</th>
+                <th>Start</th>
+                <th>Studio</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Кількість активних проєктів</td>
+                <td>До 3 проєктів</td>
+                <td>Без обмежень</td>
+              </tr>
+              <tr>
+                <td>Хмарне сховище</td>
+                <td>10 ГБ</td>
+                <td>500 ГБ</td>
+              </tr>
+              <tr>
+                <td>Експорт звітів та розкадровок</td>
+                <td>PDF</td>
+                <td>PDF, JSON, CSV</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Секція 5: Фінальна секція -->
+    <section class="snap-section snap-section--last" id="sec-5">
+      <div class="container">
+        <h2 class="section__title">Почніть роботу над проєктом зараз</h2>
+        <!-- 3-й спосіб: вбудований стиль (лише як виняток) -->
+        <p style="color: #2d6cdf; margin-bottom: 20px;">Реєстрація займає менше хвилини, базовий тариф безкоштовний.</p>
+        <a class="btn" href="pages/contact.html">Зв'язатися з командою</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 FrameFlow</p>
+      <ul class="footer__list">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="pages/contact.html">Контакти</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
